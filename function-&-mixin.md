@@ -128,6 +128,7 @@ mixin Bad{
  * 狗子用4条腿走路
 
  */
+
 class Monkey with Walk, Eat{
 
   @override
@@ -144,6 +145,7 @@ class Monkey with Walk, Eat{
  * 瘸腿狗子用3条腿走路
 
  */
+
 class LameDog extends Dog{
 
   walk() {
@@ -157,6 +159,7 @@ class LameDog extends Dog{
 /**
  * 男人
  */
+
 class Man extends Person with Walk, Eat{
 
   @override
@@ -176,12 +179,14 @@ class Man extends Person with Walk, Eat{
 /**
  * 渣男，首先是个男人，然后很渣
  */
+
 class BadMan extends Man with Bad{
 }
 
 /**
  * IT男首先是个人，然后会走，会吃，会写代码。不会写代码最多算个男人
  */
+
 class ITMan extends Person with Walk, Eat, Code{
 
 }
@@ -189,6 +194,7 @@ class ITMan extends Person with Walk, Eat, Code{
 /**
  * IT渣男，比如xx哈
  */
+
 class ItBadMan extends BadMan{
   
 }
