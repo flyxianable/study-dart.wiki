@@ -75,8 +75,7 @@ class DartTest{
     编译不报错，因为dynamic不做编译检查
 
     String b = obj.str; ❌
-
-   编译报错，因为Object没有str这个属性
+    编译报错，因为Object没有str这个属性
 
   }
 
