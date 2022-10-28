@@ -18,6 +18,7 @@ var t = "hi world";
 
 **t = 1000;**
 
+
 ### 2、dynamic和Object
 
 **(1) 相同点**
@@ -48,18 +49,58 @@ x = 1000;
 
 dynamic 则是告诉编译器，我们知道自己在做什么，不用做类型检测
 
+  **示例：**
+
+class DartTest{
+
+  //测试dynamic和Object
   dynamic dyn;
   Object obj;
 
   void testDynaObj(){
 
-    dyn.abc();
-    obj.abc(); //编译报错
+    //方法
 
-    String a = dyn.str;
-    String b = obj.str; //编译报错
+    dyn.abc(); //编译不报错，因为dynamic不做编译检查
+
+    **obj.abc();//编译报错，因为Object没有abc()这个方法**
+
+    //属性
+    String a = dyn.str; ////编译不报错，因为dynamic不做编译检查
+
+    **String b = obj.str; //编译报错，因为Object没有str这个属性**
   }
 
+}
+
+
+
+
+3、final和const
+   相同点：都是常量的写法
+   不同点：const比final更加严格。
+          final只是要求变量在初始化后值不变，但通过final，我们无法在编译时（运行之前）知道这个变量的值；
+          而const所修饰的是编译时常量，我们在编译时就已经知道了它的值，显然，它的值也是不可改变的。
+
+   **示例：**
+
+  class DartTest{
+
+ 
+  //测试final 和const
+
+  final a;
+  
+  **const b = "abc"; //报错**
+
+  //系统错误提示
+  //Only static fields can be declared as const.
+
+  // (Documentation)  Try declaring the field as final, or adding the keyword 'static'.
+
+}
+
+  const c = "art"; //正确，定义在class外面
 
 
 # 【第一个statefulWidget工程】
