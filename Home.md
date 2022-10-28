@@ -63,12 +63,12 @@ class DartTest{
 
     dyn.abc(); //编译不报错，因为dynamic不做编译检查
 
-    **obj.abc();//编译报错，因为Object没有abc()这个方法**
+    obj.abc(); //编译报错，因为Object没有abc()这个方法
 
     //属性
-    String a = dyn.str; ////编译不报错，因为dynamic不做编译检查
+    String a = dyn.str; //编译不报错，因为dynamic不做编译检查
 
-    **String b = obj.str; //编译报错，因为Object没有str这个属性**
+    String b = obj.str; //编译报错，因为Object没有str这个属性
   }
 
 }
@@ -91,7 +91,7 @@ class DartTest{
 
   final a;
   
-  **const b = "abc"; //报错**
+  **const b = "abc"; ////报错**
 
   //系统错误提示
   //Only static fields can be declared as const.
