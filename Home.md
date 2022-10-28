@@ -119,6 +119,42 @@ class DartTest{
 
   //正确，定义在class外面，就不用声明为静态了
 
+4、空检查
+
+  testA() {
+
+    int i;  ✅
+
+    print(i * 8); ❌
+
+   //The non-nullable local variable 'i' must be assigned before it can be used. (Documentation)
+
+    // Try giving it an initializer expression, or ensure that it's assigned on every execution path.
+
+  }
+
+  testB(){
+
+    int i = 8; ✅//默认为不可空，必须在定义时初始化。
+
+    int? j; ✅// 定义为可空类型，对于可空变量，我们在使用前必须判空。
+
+    // 如果我们预期变量不能为空，但在定义时不能确定其初始值，则可以加上late关键字，
+    // 表示会稍后初始化，但是在正式使用它之前必须得保证初始化过了，否则会报错
+
+    late int k; ✅
+
+    int a = k * 5; ❌
+
+    //The late local variable 'k' is definitely unassigned at this point. (Documentation)
+    //Ensure that it is assigned on necessary execution paths.
+
+    k=9; ✅
+
+    int b = k * 5; 对勾
+
+  }
+
 
 # 【第一个statefulWidget工程】
 
