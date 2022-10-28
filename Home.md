@@ -6,19 +6,19 @@ Welcome to the flutter-study wiki!
 
 ## 目录：
 
-### 1、变量
+### 第一章：变量
 
 https://github.com/flyxianable/flutter-study/wiki#%E4%B8%80%E5%8F%98%E9%87%8F%E5%A3%B0%E6%98%8E
 
-### 2、函数及mixin
+### 第二章：函数及mixin
 
 https://github.com/flyxianable/flutter-study/wiki/%E5%87%BD%E6%95%B0%E5%8F%8Amixin
 
-### 3、future
+### 第三章：future
 
 https://github.com/flyxianable/flutter-study/wiki/Future
 
-## 【第一部分】
+## 【第一章】
 
 ### 1. var
 
