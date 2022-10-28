@@ -10,13 +10,13 @@ Welcome to the flutter-study wiki!
 
 类似于 JavaScript 中的var，它可以接收任何类型的变量，但**最大的不同是 Dart 中 var 变量一旦赋值，类型便会确定，则不能再改变其类型**，如
 
-var t = "hi world";
+var t = "hi world"; ✅
 
 **// 下面代码在dart中会报错，因为变量t的类型已经确定为String，**
 
 **// 类型一旦确定后则不能再更改其类型。**
 
-**t = 1000;**
+**t = 1000;** ❌
 
 
 ### 2、dynamic和Object
@@ -31,19 +31,19 @@ dynamic t;
 
 Object x;
 
-t = "hi world";
+t = "hi world";  ✅
 
-x = 'Hello Object';
+x = 'Hello Object'; ✅
 
 //下面代码没有问题
 
-t = 1000;
+t = 1000;  ✅
 
-x = 1000;
+x = 1000;  ✅
 
 **（2）不同点**
 
-**dynamic 与Object 的最大的区别是在静态类型检查上**：
+**dynamic 与 Object 的最大的区别是在静态类型检查上**：
 
 使用 Object 时，我们只是在说接受任意类型，我们需要的是一个 Object。类型系统会保证其类型安全。
 
@@ -61,23 +61,32 @@ class DartTest{
 
     //方法
 
-    dyn.abc(); //编译不报错，因为dynamic不做编译检查
+    dyn.abc(); ✅
 
-    obj.abc(); //编译报错，因为Object没有abc()这个方法
+    编译不报错，因为dynamic不做编译检查
+
+    obj.abc(); ❌
+
+    编译报错，因为Object没有abc()这个方法
 
     //属性
-    String a = dyn.str; //编译不报错，因为dynamic不做编译检查
+    String a = dyn.str;  ✅
 
-    String b = obj.str; //编译报错，因为Object没有str这个属性
+    编译不报错，因为dynamic不做编译检查
+
+    String b = obj.str; ❌
+
+   编译报错，因为Object没有str这个属性
+
   }
 
 }
 
 
+### 3、final和const
 
+   相同点：都是常量的写法 
 
-3、final和const
-   相同点：都是常量的写法
    不同点：const比final更加严格。
           final只是要求变量在初始化后值不变，但通过final，我们无法在编译时（运行之前）知道这个变量的值；
           而const所修饰的是编译时常量，我们在编译时就已经知道了它的值，显然，它的值也是不可改变的。
@@ -89,18 +98,25 @@ class DartTest{
  
   //测试final 和const
 
-  final a;
-  
-  **const b = "abc"; ////报错**
+  final finalA;  ❌
 
-  //系统错误提示
+  //错误，没有赋值
+
+  final finalB = "abc";
+  
+  const constA = "abc"; ❌
+
+  //系统错误提示：
+
   //Only static fields can be declared as const.
 
   // (Documentation)  Try declaring the field as final, or adding the keyword 'static'.
 
 }
 
-  const c = "art"; //正确，定义在class外面
+  const constA = "art"; ✅
+
+  //正确，定义在class外面，就不用声明为静态了
 
 
 # 【第一个statefulWidget工程】
