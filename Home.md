@@ -157,5 +157,35 @@ class DartTest{
   }
 
 
+### 5、函数
+
+Dart是一种真正的面向对象的语言，所以即使是函数也是对象，并且有一个类型Function。
+这意味着函数可以赋值给变量或作为参数传递给其他函数，这是函数式编程的典型特征。
+
+class FunctionTest{
+  
+  void say(String str){
+    String my = str;
+    print("function say");
+  }
+
+  void test(){
+    var say = ("abc");
+    print(say);
+  }
+}
+
+执行new FunctionTest().test()的结果：
+
+**I/flutter: abc**
+
+通过打印结果可以知道，函数并没有被调用，只是被赋值了，代码逻辑也确实如此。
+
+
+
+
+
+
+
 # 【第一个statefulWidget工程】
 
