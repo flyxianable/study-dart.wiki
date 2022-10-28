@@ -62,16 +62,13 @@ class DartTest{
     //方法
 
     dyn.abc(); ✅
-
     编译不报错，因为dynamic不做编译检查
 
     obj.abc(); ❌
-
     编译报错，因为Object没有abc()这个方法
 
     //属性
     String a = dyn.str;  ✅
-
     编译不报错，因为dynamic不做编译检查
 
     String b = obj.str; ❌
@@ -105,14 +102,14 @@ class DartTest{
   
   const constA = "A"; ❌
 
-  //系统错误提示：
+  //在类内部的const必须定位为static，估计一般不这么用
 
   //Only static fields can be declared as const.
 
   // (Documentation)  Try declaring the field as final, or adding the keyword 'static'.
 
-
-  const constE = constB; ✅
+  
+  const constE = constB; ✅  //赋值
 
 }
 
