@@ -18,7 +18,7 @@ https://github.com/flyxianable/flutter-study/wiki/%E5%87%BD%E6%95%B0%E5%8F%8Amix
 
 https://github.com/flyxianable/flutter-study/wiki/Future
 
-## 一、变量声明
+## 【第一部分】
 
 ### 1. var
 
