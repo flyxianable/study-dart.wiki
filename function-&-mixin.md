@@ -8,13 +8,19 @@ Dart是一种真正的面向对象的语言，所以即使是函数也是对象�
 class FunctionTest{
   
   void say(String str){
+
     String my = str;
+
     print("function say");
+
   }
 
   void test(){
+
     var say = ("abc");
+
     print(say);
+
   }
 }
 
@@ -46,10 +52,14 @@ Dart 是不支持多继承的，但是它支持 mixin，简单来讲 mixin 可�
  * 人之所以区别于猿猴，是因为学会了发明工具
  */
 class Person{
+
   say(){
+
     print("say something, balabala");
+
   }
   makeTools(){
+
     print("makeTools make person become different with the monkey");
   }
 }
@@ -58,8 +68,11 @@ class Person{
  * 往面向对象靠，这有点像接口interface
  */
 mixin Eat{
+
   eat(){
+
     print("eat, eat, just eat, like a pig to eat ha");
+
   }
 }
 
@@ -67,8 +80,11 @@ mixin Eat{
  * 行走
  */
 mixin Walk{
+
   walk(){
+
     print("walk with legs, two or four, three? who ha");
+
   }
 }
 
@@ -76,16 +92,22 @@ mixin Walk{
  * 编码
  */
 mixin Code{
+
   code(){
+
     print("coding, coding and coding, no stop, so pitful, ha");
+
   }
 }
 /**
  * 渣
  */
 mixin Bad{
+
   bad(){
+
     print("is so bad！");
+
   }
 
 }
@@ -93,8 +115,10 @@ mixin Bad{
  * 猴子用4条腿走路
  */
 class Monkey with Walk, Eat{
+
   @override
   walk() {
+
     // TODO: implement walk
    print("walk with four legs");
   }
@@ -104,8 +128,11 @@ class Monkey with Walk, Eat{
  * 瘸腿狗子用3条腿走路
  */
 class LameDog extends Dog{
+
   walk() {
+
     // TODO: implement walk
+
     print("walk with three legs");
   }
 }
@@ -114,12 +141,16 @@ class LameDog extends Dog{
  * 男人
  */
 class Man extends Person with Walk, Eat{
+
   @override
   walk() {
+
     print("walk with two legs");
+
   }
 
   male(){
+
     print("is  male");
   }
 }
