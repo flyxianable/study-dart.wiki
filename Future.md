@@ -2,12 +2,12 @@
 
 # 一、Future异步用法
 
-  ##  1、delayed，then, catchError, whenComplete，都是链式调用，返回的还是Future对象
+ ##   1、delayed，then, catchError, whenComplete，都是链式调用，返回的还是Future对象
   
-   ### a、Future.delayed 创建了一个延时任务
-  ###  b、then中接收异步结果
-  ###  c、catchError中捕获错误
-   ### d、whenComplete无论异步任务执行成功或失败都会回调的方法
+   #### a、Future.delayed 创建了一个延时任务
+  ####  b、then中接收异步结果
+  ####  c、catchError中捕获错误
+   #### d、whenComplete无论异步任务执行成功或失败都会回调的方法
 
   int currentTimeMillis() {
 
@@ -43,7 +43,7 @@
 
    ## 2、wait用法
 
-  ###  等待多个异步任务都执行结束，才会执行的方法
+  ####  等待多个异步任务都执行结束，才会执行的方法
    
   void doFutureWait(){
     var result;
