@@ -12,7 +12,7 @@ https://github.com/flyxianable/flutter-study/wiki#%E4%B8%80%E5%8F%98%E9%87%8F%E5
 
 ### 第二章：函数及mixin
 
-https://github.com/flyxianable/flutter-study/wiki/%E5%87%BD%E6%95%B0%E5%8F%8Amixin
+https://github.com/flyxianable/flutter-study/wiki/function-&-mixin
 
 ### 第三章：future
 
