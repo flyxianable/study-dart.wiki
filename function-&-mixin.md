@@ -51,6 +51,7 @@ Dart 是不支持多继承的，但是它支持 mixin，简单来讲 mixin 可�
 /**
  * 人之所以区别于猿猴，是因为学会了发明工具
  */
+
 class Person{
 
   say(){
@@ -74,6 +75,7 @@ mixin Eat{
     print("eat, eat, just eat, like a pig to eat ha");
 
   }
+
 }
 
 /**
@@ -86,6 +88,7 @@ mixin Walk{
     print("walk with legs, two or four, three? who ha");
 
   }
+
 }
 
 /**
@@ -122,6 +125,7 @@ class Monkey with Walk, Eat{
     // TODO: implement walk
    print("walk with four legs");
   }
+
 }
 
 /**
@@ -153,6 +157,7 @@ class Man extends Person with Walk, Eat{
 
     print("is  male");
   }
+
 }
 
 /**
