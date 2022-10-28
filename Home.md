@@ -103,7 +103,7 @@ class DartTest{
 
   final finalB = "abc";
   
-  const constA = "abc"; ❌
+  const constA = "A"; ❌
 
   //系统错误提示：
 
@@ -111,9 +111,14 @@ class DartTest{
 
   // (Documentation)  Try declaring the field as final, or adding the keyword 'static'.
 
+
+  const constE = constB; ✅
+
 }
 
-  const constA = "art"; ✅
+  const constB = "B";
+  const constC = "C";
+  const constD = constB;
 
   //正确，定义在class外面，就不用声明为静态了
 
