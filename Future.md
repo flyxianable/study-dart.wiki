@@ -87,20 +87,30 @@
   /**
    * 模拟回调地狱的写法，多层嵌套
    * ⚠️注：不推荐使用
+
    */
+
   void hellDemo(){
+
     login("lyb", "123456").then((loginId) => {
+
       getUserName(loginId).then((userName) => {
+
         saveLoginName(userName).then((value) => {
+
           print("saveFinished")
+
         })
+
       })
+
     });
   }
 
 （2）如何使用async/wait优化
 
     //相比上面的多层嵌套，是不是代码可读性和整洁性提高了很多
+
     doTask() async{
    
       String loginId = await login("lyb", "123456");
