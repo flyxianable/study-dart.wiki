@@ -67,3 +67,45 @@
 
     });
   }
+
+  ## 3、aysnc/wait
+ #### 使用场景：会出现回调地狱的时候，也就是多层嵌套的时候（多到18层，就是地狱吧）
+
+ （1）回调
+
+  Future<String> login(String name, String pwd) async{
+    return "id13579";
+  }
+  Future<String> getUserName(String loginId) async{
+    return "loginLyb";
+  }
+
+  Future<void> saveLoginName(String userName) async{
+    print("save name");
+  }
+
+  /**
+   * 模拟回调地狱的写法，多层嵌套
+   * ⚠️注：不推荐使用
+   */
+  void hellDemo(){
+    login("lyb", "123456").then((loginId) => {
+      getUserName(loginId).then((userName) => {
+        saveLoginName(userName).then((value) => {
+          print("saveFinished")
+        })
+      })
+    });
+  }
+
+（2）如何使用async/wait优化
+
+    //相比上面的多层嵌套，是不是代码可读性和整洁性提高了很多
+    doTask() async{
+   
+      String loginId = await login("lyb", "123456");
+      String userName = await getUserName(loginId);
+      await saveLoginName(userName);
+    
+  }
+
