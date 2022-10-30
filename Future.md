@@ -114,7 +114,9 @@
     doTask() async{
    
       String loginId = await login("lyb", "123456");
+
       String userName = await getUserName(loginId);
+
       await saveLoginName(userName);
     
   }
