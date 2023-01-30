@@ -49,7 +49,9 @@ dynamic 则是告诉编译器，我们知道自己在做什么，不用做类型
 class DartTest{
 
   //测试dynamic和Object
+
   dynamic dyn;
+
   Object obj;
 
   void testDynaObj(){
