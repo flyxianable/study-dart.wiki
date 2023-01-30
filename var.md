@@ -89,17 +89,17 @@ class DartTest{
   class DartTest{
 
  
-  //测试final 和const
+**//测试final 和const**
 
   final finalA;  ❌
 
-  //错误，没有赋值
+**//错误，没有赋值**
 
   final finalB = "abc";
   
   const constA = "A"; ❌
 
-  //在类内部的const必须定位为static，估计一般不这么用
+**//在类内部的const必须定位为static，估计一般不这么用**
 
   //Only static fields can be declared as const.
 
@@ -110,14 +110,15 @@ class DartTest{
 
 }
 
+** //正确，定义在class外面，就不用声明为静态了**
+
   const constB = "B"; ✅
 
   const constC = "C"; ✅
 
   const constD = constB; ✅
 
-  //正确，定义在class外面，就不用声明为静态了
-
+ 
 
 ### 4、空检查
 
