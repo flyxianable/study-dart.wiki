@@ -110,7 +110,7 @@ class DartTest{
 
 }
 
-** //正确，定义在class外面，就不用声明为静态了**
+**//正确，定义在class外面，就不用声明为静态了**
 
   const constB = "B"; ✅
 
