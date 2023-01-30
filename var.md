@@ -111,7 +111,9 @@ class DartTest{
 }
 
   const constB = "B"; ✅
+
   const constC = "C"; ✅
+
   const constD = constB; ✅
 
   //正确，定义在class外面，就不用声明为静态了
