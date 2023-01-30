@@ -71,6 +71,7 @@ class Person{
  * 往面向对象靠，这有点像接口interface
 
  */
+
 mixin Eat{
 
   eat(){
@@ -129,7 +130,7 @@ mixin Bad{
 
  */
 
-class Monkey with Walk, Eat{
+class Dog with Walk, Eat{
 
   @override
   walk() {
