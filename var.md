@@ -152,6 +152,6 @@ class DartTest{
 
     k=9; ✅
 
-    int b = k * 5; 对勾
+    int b = k * 5; ✅
 
   }
